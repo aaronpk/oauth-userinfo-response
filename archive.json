@@ -1,7 +1,7 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-11-19T05:04:35.070675+00:00",
-  "repo": "aaronpk/openid-simplified-userinfo-response",
+  "timestamp": "2026-11-22T04:05:31.016159+00:00",
+  "repo": "aaronpk/oauth-userinfo-response",
   "labels": [
     {
       "name": "bug",
